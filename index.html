@@ -1,0 +1,537 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Nadia ❤️</title>
+
+    <meta name="description" content="Terima kasih sudah hadir dalam hidupku, Nadia.">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="background"></div>
+
+    <!-- MAIN WEBSITE -->
+    <main class="container">
+
+        <!-- OPENING SECTION -->
+        <section class="opening">
+
+            <p class="subtitle">
+                A LITTLE PLACE MADE JUST FOR YOU
+            </p>
+
+            <h1>
+                For My
+                <span>Princess</span>
+            </h1>
+
+            <p class="description">
+                Terima kasih sudah hadir dalam hidupku.
+            </p>
+
+            <p class="recipient">
+                To: Nadia ❤️
+            </p>
+
+            <button id="openButton">
+                Open My Heart
+            </button>
+
+        </section>
+
+        <!-- MEMORY SECTION -->
+        <section id="memories" class="memories">
+
+            <h2>Our Memories</h2>
+
+            <p>
+                Every picture has a story.
+                Every moment has a meaning.
+            </p>
+
+        </section>
+
+        
+<!-- PHOTO GALLERY -->
+<section id="gallery" class="gallery">
+
+    <p class="gallery-subtitle">A COLLECTION OF US</p>
+
+    <h2>Our Little Moments</h2>
+
+    <p class="gallery-description">
+        Some moments deserve to be remembered forever.
+    </p>
+
+    <div class="photo-container">
+
+        <button class="photo-card"
+            data-caption="The beginning of our beautiful story.">
+            <img src="assets/images/memory-01.jpeg"
+                alt="Kenangan pertama kita">
+            <span>Our Beginning ❤️</span>
+        </button>
+
+        <button class="photo-card"
+            data-caption="A moment I wish I could relive.">
+            <img src="assets/images/memory-02.jpeg"
+                alt="Kenangan bersama">
+            <span>My Favorite Moment</span>
+        </button>
+
+        <button class="photo-card"
+            data-caption="Your smile makes everything better.">
+            <img src="assets/images/memory-03.jpeg"
+                alt="Senyum Nadia">
+            <span>Your Beautiful Smile</span>
+        </button>
+
+        <button class="photo-card"
+            data-caption="Every little moment with you matters.">
+            <img src="assets/images/memory-04.jpeg"
+                alt="Momen kebersamaan">
+            <span>Little Happiness</span>
+        </button>
+
+        <button class="photo-card"
+            data-caption="And many more memories waiting for us.">
+            <img src="assets/images/memory-05.jpeg"
+                alt="Kenangan favorit">
+            <span>Forever Memories</span>
+        </button>
+
+    </div>
+
+</section>
+
+<!-- PHOTO LIGHTBOX -->
+<div id="photoLightbox" class="lightbox">
+
+    <button id="closeLightbox" class="close-lightbox"
+        aria-label="Tutup foto">
+        &times;
+    </button>
+
+    <img id="lightboxImage" src="" alt="Foto kenangan">
+
+    <p id="lightboxCaption"></p>
+
+</div>
+
+       
+<!-- VIDEO SECTION -->
+<section id="videos" class="videos">
+
+    <p class="gallery-subtitle">OUR LITTLE MOVIES</p>
+
+    <h2>Our Beautiful Moments</h2>
+
+    <p class="gallery-description">
+        Little moments, beautiful memories,
+        and stories I never want to forget.
+    </p>
+
+    <div class="video-container">
+
+        <!-- VIDEO 1 -->
+        <article class="video-card">
+
+            <video controls preload="metadata"
+                playsinline poster="assets/images/pic1.jpg">
+
+                <source src="assets/videos/video-01.mp4"
+                    type="video/mp4">
+
+                Browser kamu tidak mendukung video.
+            </video>
+
+            <div class="video-info">
+                <h3>Our Special Day</h3>
+                <p>A moment worth remembering forever.</p>
+            </div>
+
+        </article>
+
+
+        <!-- VIDEO 2 -->
+        <article class="video-card">
+
+            <video controls preload="metadata"
+                playsinline poster="assets/images/pic1.jpg">
+
+                <source src="assets/videos/video-02.mp4"
+                    type="video/mp4">
+
+                Browser kamu tidak mendukung video.
+            </video>
+
+            <div class="video-info">
+                <h3>Little Adventures</h3>
+                <p>Every journey is better with you.</p>
+            </div>
+
+        </article>
+
+
+        <!-- VIDEO 3 -->
+        <article class="video-card">
+
+            <video controls preload="metadata"
+                playsinline poster="assets/images/pic1.jpg">
+
+                <source src="assets/videos/video-03.mp4"
+                    type="video/mp4">
+
+                Browser kamu tidak mendukung video.
+            </video>
+
+            <div class="video-info">
+                <h3>My Favorite Memories</h3>
+                <p>Moments I wish could last forever.</p>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+        
+<!-- LOVE LETTER -->
+<section id="letter" class="letter">
+
+    <p class="gallery-subtitle">
+        WORDS FROM MY HEART
+    </p>
+
+    <h2>A Letter For You</h2>
+
+    <p class="letter-intro">
+        There are things I want you to know, Nadia.
+    </p>
+
+    <!-- ENVELOPE -->
+    <div class="envelope-container">
+
+        <div class="envelope">
+
+            <div class="envelope-heart">♥</div>
+
+            <p>To My Princess</p>
+
+            <span>With Love, Always</span>
+
+        </div>
+
+        <button id="openLetterButton">
+            Open My Letter 💌
+        </button>
+
+    </div>
+
+    <!-- LETTER CONTENT -->
+    <div id="letterContent" class="letter-content">
+
+        <div class="letter-paper">
+
+            <p class="letter-date">
+                To My Dearest Nadia,
+            </p>
+
+            <h3>My Beautiful Princess ❤️</h3>
+
+            <div id="typedLetter" class="typed-letter"></div>
+
+            <p class="letter-signature">
+                With all my heart,<br>
+                Yours Always ❤️
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =================================
+     OUR JOURNEY
+================================= -->
+
+
+
+<section id="journey" class="journey">
+  <p class="gallery-subtitle">SETIAP KISAH CINTA PUNYA AWAL</p>
+  <h2>Perjalanan Kita</h2>
+  <p class="journey-intro">
+    Terkadang, hal sederhana justru menjadi kenangan yang paling istimewa.
+  </p>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span>6 SEPTEMBER 2026</span>
+        <h3>Awal Kita Bertemu</h3>
+        <p>
+          Semuanya berawal dari perjalanan bersama teman-teman
+          ke Kali Klaogin, Kabupaten Sorong Selatan.
+          Awalnya, aku bahkan tidak terlalu memperhatikanmu.
+          Sampai pada suatu saat, pandangan kita bertemu.
+          Aku menatap matamu, dan entah bagaimana,
+          seketika aku seperti hanyut di dalamnya.
+          Siapa sangka, pertemuan sederhana itu
+          akan menjadi salah satu kenangan terindah dalam hidupku.
+        </p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span>SEBUAH AWAL YANG INDAH</span>
+        <h3>Ketika Kamu Menjadi Istimewa</h3>
+        <p>
+          Dari pertemuan yang awalnya biasa saja,
+          perlahan kamu menjadi seseorang yang begitu berarti.
+          Tanpa kusadari, ada banyak hal tentangmu
+          yang ingin terus kukenal, kusayangi,
+          dan kujaga keberadaannya dalam hidupku.
+        </p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span>SETIAP MOMEN BERSAMAMU</span>
+        <h3>Kenangan Kecil Kita</h3>
+        <p>
+          Setiap tawa, percakapan, dan momen sederhana bersamamu
+          adalah hal yang ingin selalu kuingat.
+          Bahkan hal-hal kecil terasa begitu berarti
+          ketika kulewati bersamamu, Princess.
+        </p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span>KISAH KITA MASIH BERLANJUT</span>
+        <h3>Untuk Hari-Hari Mendatang</h3>
+        <p>
+          Aku memang tidak tahu apa yang akan terjadi esok hari.
+          Namun, aku berharap kita masih bisa menciptakan
+          banyak kenangan, tumbuh bersama, dan tetap saling
+          memilih dalam setiap perjalanan hidup.
+          Semoga masih banyak cerita indah yang menanti kita.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- =================================
+     OUR TIME TOGETHER
+================================= -->
+
+<section class="time-together">
+
+    <p class="gallery-subtitle">EVERY SECOND WITH YOU</p>
+
+    <h2>Our Time Together</h2>
+
+    <p class="journey-intro">
+        Every day with you is a gift.
+    </p>
+
+    <div id="relationshipCounter" class="counter">
+
+        <div class="counter-box">
+            <strong id="days">---</strong>
+            <span>Days</span>
+        </div>
+
+        <div class="counter-box">
+            <strong id="hours">--</strong>
+            <span>Hours</span>
+        </div>
+
+        <div class="counter-box">
+            <strong id="minutes">--</strong>
+            <span>Minutes</span>
+        </div>
+
+        <div class="counter-box">
+            <strong id="seconds">--</strong>
+            <span>Seconds</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =================================
+     A THOUSAND REASONS
+================================= -->
+
+<section id="reasons" class="reasons">
+
+    <p class="gallery-subtitle">
+        LITTLE THINGS I LOVE ABOUT YOU
+    </p>
+
+    <h2>A Thousand Reasons</h2>
+
+    <p class="reasons-intro">
+        I could write a thousand reasons,
+        but let me start with a few.
+    </p>
+
+    <div class="reason-card">
+
+        <div class="reason-heart">♥</div>
+
+        <p id="reasonNumber">REASON #01</p>
+
+        <h3 id="reasonText">
+            Your beautiful smile.
+        </h3>
+
+        <span id="reasonDescription">
+            It makes even an ordinary day feel special.
+        </span>
+
+    </div>
+
+    <button id="nextReasonButton" class="reason-button">
+        Give Me Another Reason ❤️
+    </button>
+
+    <p class="reason-footer">
+        And I still have a thousand more.
+    </p>
+
+</section>
+
+
+<!-- ONE LAST THING -->
+<section class="final-surprise">
+    <div class="final-heart">♥</div>
+
+    <p class="gallery-subtitle">SEBUAH PESAN UNTUKMU</p>
+
+    <h2>Untuk Princess-ku</h2>
+
+    <div class="final-message">
+        <p>
+            Aku tidak pernah menyangka bahwa sebuah perjalanan
+            sederhana ke Kali Klaogin akan menjadi salah satu
+            kenangan yang begitu berharga bagiku.
+        </p>
+
+        <p>
+            Awalnya, kamu hanyalah seseorang yang kutemui
+            dalam perjalanan. Namun, ada satu momen ketika
+            pandangan kita bertemu, dan aku menatap matamu.
+            Entah bagaimana, saat itu ada sesuatu yang
+            sulit kujelaskan.
+        </p>
+
+        <p>
+            Sejak saat itu, kamu menjadi bagian dari cerita
+            yang begitu ingin kujaga.
+        </p>
+
+        <p>
+            Aku mungkin tidak selalu pandai mengungkapkan
+            perasaan melalui kata-kata. Aku juga mungkin
+            tidak bisa menjelaskan dengan sempurna betapa
+            berharganya dirimu bagiku.
+        </p>
+
+        <p>
+            Namun, satu hal yang ingin kamu tahu:
+        </p>
+
+        <p>
+            Bagiku, semuanya tentang dirimu itu istimewa.
+            Bukan hanya senyummu, bukan hanya matamu,
+            bukan hanya caramu membuatku bahagia,
+            tetapi seluruh dirimu.
+        </p>
+
+        <p>
+            Terima kasih sudah hadir dalam hidupku, Princess.
+        </p>
+
+        <p>
+            Jika suatu hari aku diberi kesempatan untuk
+            mengulang semuanya, aku tetap ingin dipertemukan
+            denganmu, dengan cara yang sama,
+            bahkan mungkin dengan perasaan yang lebih dalam.
+        </p>
+
+        <h3>I Love You, Princess. ❤️</h3>
+
+        <p>
+            Dan semoga kisah kita masih punya begitu banyak
+            halaman untuk ditulis bersama.
+        </p>
+    </div>
+
+    <p class="final-signature">
+        I'm Yours. ❤️
+    </p>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="footer-heart">♥</div>
+
+    <p>Made with love, especially for Nadia.</p>
+
+    <p class="footer-message">
+        Thank you for being part of my story.
+    </p>
+
+    <span class="footer-signature">
+        Forever grateful. ❤️
+    </span>
+
+    <p class="copyright">
+        © 2026 Nadia Memories
+    </p>
+
+</footer>
+
+</main>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="backgroundMusic" loop>
+    <source src="assets/music/background.mp3" type="audio/mpeg">
+</audio>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

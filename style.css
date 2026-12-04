@@ -1,0 +1,1019 @@
+
+/* =================================
+   NADIA MEMORIES
+   DARK ROMANTIC THEME
+================================= */
+
+/* 1. RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #09070b;
+    color: #f5e9e9;
+    overflow-x: hidden;
+}
+
+/* 2. BACKGROUND */
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        radial-gradient(
+            circle at 50% 35%,
+            rgba(112, 18, 48, 0.28),
+            transparent 45%
+        ),
+        radial-gradient(
+            circle at 10% 90%,
+            rgba(80, 15, 35, 0.15),
+            transparent 40%
+        ),
+        #09070b;
+}
+
+/* 3. MAIN CONTAINER */
+.container {
+    width: 100%;
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* 4. OPENING SECTION */
+.opening {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 20px;
+}
+
+/* SMALL TEXT */
+.subtitle {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: #c9a66b;
+    margin-bottom: 30px;
+
+    animation: fadeIn 2s ease;
+}
+
+/* MAIN TITLE */
+.opening h1 {
+    font-size: clamp(45px, 9vw, 85px);
+    font-weight: normal;
+    line-height: 1.2;
+    color: #f7eeee;
+
+    animation: fadeIn 2s ease;
+}
+
+.opening h1 span {
+    display: block;
+    font-style: italic;
+    color: #c58a9b;
+}
+
+/* DESCRIPTION */
+.description {
+    margin-top: 25px;
+    font-size: 17px;
+    color: #c7b6bc;
+    line-height: 1.8;
+}
+
+.recipient {
+    margin-top: 15px;
+    font-size: 16px;
+    color: #d8b77c;
+}
+
+/* 5. BUTTON */
+#openButton {
+    margin-top: 40px;
+    padding: 15px 38px;
+
+    border: 1px solid #b47b88;
+    border-radius: 50px;
+
+    background: transparent;
+    color: #f5e9e9;
+
+    font-size: 13px;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+#openButton:hover {
+    background: #792b43;
+    border-color: #d9a6b4;
+
+    box-shadow:
+        0 0 20px rgba(180, 75, 110, 0.35);
+
+    transform: translateY(-3px);
+}
+
+/* 6. GENERAL SECTIONS */
+
+.memories,
+.gallery,
+.videos,
+.letter {
+    padding: 45px 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+
+.memories h2,
+.gallery h2,
+.videos h2,
+.letter h2 {
+    font-size: clamp(30px, 5vw, 42px);
+    font-weight: normal;
+    font-style: italic;
+    color: #d9a6b4;
+    margin-bottom: 25px;
+}
+
+.memories p,
+.letter p {
+    color: #c7b6bc;
+    font-size: 16px;
+    line-height: 2;
+}
+
+/* 7. PHOTO AND VIDEO CONTAINERS */
+.photo-container,
+.video-container {
+    width: 100%;
+    min-height: 100px;
+    margin-top: 35px;
+}
+
+/* 8. FOOTER */
+footer {
+    padding: 35px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    color: #a88a91;
+    font-size: 13px;
+}
+
+/* 9. ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 10. MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    .subtitle {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    .memories,
+    .gallery,
+    .videos,
+    .letter {
+        padding: 75px 20px;
+    }
+
+}
+
+/* =================================
+   OUR MEMORIES GALLERY
+================================= */
+
+.gallery-subtitle {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #c9a66b;
+    margin-bottom: 15px;
+}
+
+.gallery-description {
+    color: #bcaab1;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* PHOTO GRID */
+
+.photo-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+/* PHOTO CARD */
+
+.photo-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    padding: 10px;
+    background: #171118;
+
+    border: 1px solid rgba(201, 166, 107, 0.15);
+    border-radius: 8px;
+
+    cursor: pointer;
+    text-align: center;
+
+    transition: 0.4s ease;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 4px;
+
+    filter: brightness(0.88);
+    transition: 0.4s ease;
+}
+
+.photo-card span {
+    color: #d8b77c;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    padding-bottom: 8px;
+}
+
+.photo-card:hover {
+    transform: translateY(-7px);
+    border-color: #b47b88;
+
+    box-shadow: 0 10px 30px rgba(130, 30, 60, 0.2);
+}
+
+.photo-card:hover img {
+    filter: brightness(1);
+}
+
+/* =================================
+   PHOTO LIGHTBOX
+================================= */
+
+.lightbox {
+    display: none;
+
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+
+    background: rgba(5, 3, 7, 0.96);
+
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    padding: 25px;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 75vh;
+
+    object-fit: contain;
+
+    border: 1px solid rgba(201, 166, 107, 0.3);
+    border-radius: 5px;
+
+    animation: fadeIn 0.4s ease;
+}
+
+#lightboxCaption {
+    color: #d8b77c;
+    font-size: 16px;
+    font-style: italic;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.close-lightbox {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+
+    background: transparent;
+    border: none;
+
+    color: white;
+    font-size: 40px;
+
+    cursor: pointer;
+}
+
+/* MOBILE RESPONSIVE GALLERY */
+
+@media (max-width: 700px) {
+
+    .photo-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .photo-card {
+        padding: 7px;
+    }
+
+    .photo-card img {
+        height: 180px;
+    }
+
+    .photo-card span {
+        font-size: 12px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .photo-container {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-card img {
+        height: 250px;
+    }
+
+}
+
+/* =================================
+   VIDEO MEMORIES
+================================= */
+
+.video-container {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px;
+
+    margin-top: 35px;
+}
+
+/* VIDEO CARD */
+
+.video-card {
+    background: #171118;
+
+    border: 1px solid rgba(201, 166, 107, 0.18);
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    transition: 0.4s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #b47b88;
+
+    box-shadow: 0 10px 30px rgba(130, 30, 60, 0.2);
+}
+
+/* VIDEO PLAYER */
+
+.video-card video {
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    object-fit: cover;
+
+    background: #080608;
+}
+
+/* VIDEO INFORMATION */
+
+.video-info {
+    padding: 20px;
+    text-align: left;
+}
+
+.video-info h3 {
+    color: #d8b77c;
+
+    font-size: 17px;
+
+    font-weight: normal;
+
+    margin-bottom: 10px;
+}
+
+.video-info p {
+    color: #bcaab1;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+/* MOBILE VIDEO */
+
+@media (max-width: 700px) {
+
+    .video-container {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+    .video-info {
+        padding: 15px;
+    }
+
+}
+
+/* =================================
+   LOVE LETTER
+================================= */
+
+.letter-intro {
+    color: #bcaab1;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+/* ENVELOPE */
+
+.envelope-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.envelope {
+    width: 280px;
+    height: 175px;
+
+    background: linear-gradient(
+        135deg,
+        #421523,
+        #711f3c,
+        #35101f
+    );
+
+    border: 1px solid #b47b88;
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 15px 45px rgba(120, 25, 55, 0.25);
+}
+
+.envelope-heart {
+    color: #d8b77c;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.envelope p {
+    color: #f5e9e9;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.envelope span {
+    color: #d8b77c;
+    font-size: 11px;
+    margin-top: 8px;
+    letter-spacing: 2px;
+}
+
+/* OPEN BUTTON */
+
+#openLetterButton {
+    padding: 14px 30px;
+
+    border: 1px solid #b47b88;
+    border-radius: 50px;
+
+    background: transparent;
+    color: #f5e9e9;
+
+    font-size: 13px;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+#openLetterButton:hover {
+    background: #792b43;
+    transform: translateY(-3px);
+}
+
+/* LETTER PAPER */
+
+.letter-content {
+    display: none;
+
+    max-width: 650px;
+    margin: 45px auto 0;
+
+    animation: fadeIn 1.2s ease;
+}
+
+.letter-content.active {
+    display: block;
+}
+
+.letter-paper {
+    background: #eee2d5;
+    color: #39232b;
+
+    padding: 40px;
+
+    border-radius: 5px;
+
+    text-align: left;
+
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.4);
+}
+
+.letter-date {
+    color: #8b5360;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+.letter-paper h3 {
+    color: #7b3048;
+    font-size: 24px;
+    font-weight: normal;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+.typed-letter {
+    font-family: Georgia, serif;
+    font-size: 15px;
+    line-height: 2;
+    white-space: pre-line;
+    min-height: 100px;
+}
+
+.letter-signature {
+    margin-top: 35px;
+    color: #7b3048;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .envelope {
+        width: 250px;
+        height: 160px;
+    }
+
+    .letter-paper {
+        padding: 25px;
+    }
+
+    .typed-letter {
+        font-size: 14px;
+    }
+
+}
+
+/* =================================
+   WEBSITE FOOTER
+================================= */
+
+.site-footer {
+    padding: 55px 20px 30px;
+
+    border-top: 1px solid rgba(201, 166, 107, 0.15);
+
+    text-align: center;
+
+    background: rgba(10, 7, 11, 0.8);
+}
+
+.footer-heart {
+    color: #b94b69;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.site-footer p {
+    color: #d9a6b4;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.site-footer .footer-message {
+    color: #bcaab1;
+    font-size: 12px;
+}
+
+.footer-signature {
+    display: block;
+    color: #d8b77c;
+    font-size: 13px;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+.site-footer .copyright {
+    color: #78666e;
+    font-size: 10px;
+    margin-top: 35px;
+    margin-bottom: 0;
+}
+
+/* =================================
+   OUR JOURNEY TIMELINE
+================================= */
+
+.journey-intro {
+    color: #bcaab1;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 45px;
+}
+
+.timeline {
+    max-width: 650px;
+    margin: 50px auto 0;
+    position: relative;
+    text-align: left;
+}
+
+.timeline::before {
+    content: "";
+
+    position: absolute;
+    left: 18px;
+    top: 10px;
+    bottom: 10px;
+
+    width: 1px;
+    background: linear-gradient(
+        to bottom,
+        #c9a66b,
+        #792b43,
+        transparent
+    );
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 60px;
+    margin-bottom: 45px;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: 0;
+    top: 0;
+
+    width: 37px;
+    height: 37px;
+
+    border: 1px solid #b47b88;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #d8b77c;
+    background: #171018;
+}
+
+.timeline-content span {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #c9a66b;
+}
+
+.timeline-content h3 {
+    color: #d9a6b4;
+    font-size: 21px;
+    font-weight: normal;
+    margin: 12px 0;
+}
+
+.timeline-content p {
+    color: #bcaab1;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* =================================
+   RELATIONSHIP COUNTER
+================================= */
+
+.time-together {
+    padding: 65px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.counter {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.counter-box {
+    background: #171118;
+    border: 1px solid rgba(201, 166, 107, 0.2);
+    border-radius: 8px;
+    padding: 25px 10px;
+}
+
+.counter-box strong {
+    display: block;
+    font-size: 32px;
+    font-weight: normal;
+    color: #d8b77c;
+}
+
+.counter-box span {
+    display: block;
+    color: #bcaab1;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+
+/* =================================
+   FINAL SURPRISE
+================================= */
+
+.final-surprise {
+    min-height: 75vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 80px 25px;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(112, 18, 48, 0.22),
+            transparent 65%
+        );
+}
+
+.final-heart {
+    font-size: 75px;
+    color: #b94b69;
+    margin: 30px 0;
+
+    animation: heartbeat 1.5s infinite;
+}
+
+.final-message {
+    max-width: 550px;
+    color: #c7b6bc;
+    font-size: 16px;
+    line-height: 2;
+}
+
+.final-message span {
+    color: #d8b77c;
+    font-style: italic;
+    font-size: 19px;
+}
+
+.final-signature {
+    color: #d9a6b4;
+    margin-top: 30px;
+    font-style: italic;
+}
+
+
+/* HEART ANIMATION */
+
+@keyframes heartbeat {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.18);
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .counter {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .counter-box {
+        padding: 20px 8px;
+    }
+
+    .counter-box strong {
+        font-size: 27px;
+    }
+
+    .timeline-item {
+        padding-left: 52px;
+    }
+
+    .timeline-content h3 {
+        font-size: 18px;
+    }
+
+    .final-surprise {
+        min-height: 65vh;
+    }
+
+}
+
+/* COUNTER MESSAGE */
+
+.counter-message {
+    margin-top: 30px;
+    color: #d9a6b4;
+    font-size: 14px;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+.time-together {
+    padding: 65px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* =================================
+   A THOUSAND REASONS
+================================= */
+
+.reasons {
+    padding: 85px 20px;
+    text-align: center;
+}
+
+.reasons-intro {
+    color: #bcaab1;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 20px auto 40px;
+}
+
+.reason-card {
+    max-width: 500px;
+    min-height: 250px;
+    margin: auto;
+    padding: 40px 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        145deg,
+        #24121c,
+        #171018
+    );
+
+    border: 1px solid rgba(201, 166, 107, 0.3);
+    border-radius: 12px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+.reason-heart {
+    color: #bd5874;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.reason-card > p {
+    color: #c9a66b;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.reason-card h3 {
+    color: #d9a6b4;
+    font-size: 23px;
+    font-weight: normal;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.reason-card span {
+    color: #bcaab1;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.reason-button {
+    margin-top: 30px;
+    padding: 14px 25px;
+
+    background: transparent;
+    border: 1px solid #b47b88;
+    border-radius: 50px;
+
+    color: #f5e9e9;
+    font-size: 12px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.reason-button:hover {
+    background: #792b43;
+    transform: translateY(-3px);
+}
+
+.reason-footer {
+    color: #c9a66b;
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+
+    .reasons {
+        padding: 65px 18px;
+    }
+
+    .reason-card {
+        min-height: 230px;
+        padding: 30px 20px;
+    }
+
+    .reason-card h3 {
+        font-size: 20px;
+    }
+
+}
